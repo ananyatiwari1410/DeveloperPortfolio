@@ -1,0 +1,22 @@
+================================
+     SYSTEM INFORMATION REPORT
+================================
+Date: Mon Nov 30 06:32:29 UTC 2026
+
+CPU Model:
+Model name:                              11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+
+Number of CPU Cores:
+Core(s) per socket:                      4
+
+Memory Information:
+Total RAM: 3.7Gi
+Used RAM: 434Mi
+
+Top 3 Processes by CPU Usage:
+    PID COMMAND         %CPU
+      1 systemd          0.1
+    100 systemd-udevd    0.0
+    429 systemd          0.0
+
+Report generated successfully.
