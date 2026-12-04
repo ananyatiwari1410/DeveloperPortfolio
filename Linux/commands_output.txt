@@ -1,34 +1,39 @@
-total 48
-drwxr-x--- 6 ananya ananya 4096 Nov 30 06:12 .
+===== HOME DIRECTORY =====
+total 60
+drwxr-x--- 7 ananya ananya 4096 Dec  4 06:40 .
 drwxr-xr-x 3 root   root   4096 Nov 21 14:24 ..
--rw------- 1 ananya ananya 4091 Nov 30 05:53 .bash_history
+-rw------- 1 ananya ananya 7345 Dec  4 06:43 .bash_history
 -rw-r--r-- 1 ananya ananya  220 Nov 21 14:24 .bash_logout
 -rw-r--r-- 1 ananya ananya 3771 Nov 21 14:24 .bashrc
 drwxr-x--- 4 ananya ananya 4096 Nov 21 14:26 .cache
 drwxr-x--- 3 ananya ananya 4096 Nov 21 14:26 .config
--rw-r--r-- 1 ananya ananya   65 Nov 21 14:32 .gitconfig
+-rw------- 1 ananya ananya   77 Dec  4 06:40 .git-credentials
+-rw-r--r-- 1 ananya ananya   94 Dec  4 00:12 .gitconfig
 drwxr-xr-x 2 ananya ananya 4096 Nov 21 14:26 .landscape
--rw------- 1 ananya ananya   20 Nov 30 06:12 .lesshst
+-rw------- 1 ananya ananya   20 Dec  4 00:21 .lesshst
 drwx------ 3 ananya ananya 4096 Nov 21 14:37 .local
--rw-r--r-- 1 ananya ananya    0 Nov 30 05:49 .motd_shown
+-rw-r--r-- 1 ananya ananya    0 Dec  4 00:10 .motd_shown
 -rw-r--r-- 1 ananya ananya  807 Nov 21 14:24 .profile
+drwxr-xr-x 2 ananya ananya 4096 Nov 30 06:38 DeveloperPortfolio_Backups
+===== RUNNING PROCESSES =====
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root           1  0.1  0.4  24608 15588 ?        Ss   05:49   0:03 /sbin/init
-root           2  0.0  0.0   3820  2528 hvc0     Sl+  05:49   0:00 /init
-root           3  0.0  0.0   3680  2220 hvc0     S+   05:49   0:00 init-watcher
-root           7  0.0  0.0   3820  2296 hvc0     Sl+  05:49   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
-root          53  0.0  0.4  50668 18272 ?        S<s  05:49   0:00 /usr/lib/systemd/systemd-journald
-systemd+      87  0.0  0.3  22416 14536 ?        Ss   05:49   0:00 /usr/lib/systemd/systemd-resolved
-root         100  0.0  0.3  34728 12052 ?        Ss   05:49   0:01 /usr/lib/systemd/systemd-udevd
-root         121  0.0  0.0   2888  2012 ?        Ss   05:49   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
-root         136  0.0  0.0   4472  3208 ?        Ss   05:49   0:00 /usr/sbin/cron -f -P
+root           1  8.2  0.3  24148 15436 ?        Ss   06:52   0:03 /sbin/init
+root           2  0.0  0.0   3820  2528 hvc0     Sl+  06:52   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   06:52   0:00 init-watcher
+root           7  0.0  0.0   3820  2292 hvc0     Sl+  06:52   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          59  1.0  0.4  42452 19332 ?        S<s  06:52   0:00 /usr/lib/systemd/systemd-journald
+systemd+      91  1.0  0.3  22416 14544 ?        Ss   06:52   0:00 /usr/lib/systemd/systemd-resolved
+root         103  1.9  0.3  34728 12104 ?        Ss   06:52   0:00 /usr/lib/systemd/systemd-udevd
+root         164  0.4  0.0   2888  2016 ?        Ss   06:52   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         165  0.0  0.0   4472  3228 ?        Ss   06:52   0:00 /usr/sbin/cron -f -P
+===== DISK USAGE =====
 Filesystem      Size  Used Avail Use% Mounted on
 none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
 /dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
 none            1.9G  4.0K  1.9G   1% /mnt/wsl
-drivers         476G  164G  312G  35% /usr/lib/wsl/drivers
+drivers         476G  166G  311G  35% /usr/lib/wsl/drivers
 /dev/sdd       1007G  1.6G  955G   1% /
-none            1.9G   40K  1.9G   1% /mnt/wslg
+none            1.9G   32K  1.9G   1% /mnt/wslg
 none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
 rootfs          1.9G  3.4M  1.9G   1% /init
 none            1.9G  524K  1.9G   1% /run
@@ -36,12 +41,13 @@ none            1.9G     0  1.9G   0% /run/lock
 none            1.9G     0  1.9G   0% /run/shm
 none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
 none            1.9G   80K  1.9G   1% /mnt/wslg/doc
-C:\             476G  164G  312G  35% /mnt/c
+C:\             476G  166G  311G  35% /mnt/c
 tmpfs           1.9G     0  1.9G   0% /tmp
 none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
 none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
 none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
 tmpfs           379M   12K  379M   1% /run/user/1000
+===== MEMORY USAGE =====
                total        used        free      shared  buff/cache   available
-Mem:           3.7Gi       424Mi       3.1Gi       4.1Mi       261Mi       3.3Gi
+Mem:           3.7Gi       414Mi       2.9Gi       4.1Mi       512Mi       3.3Gi
 Swap:          1.0Gi          0B       1.0Gi
